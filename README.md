@@ -95,4 +95,8 @@ npm test
 ```
 
 Real @goat-sdk/core PluginBase and createTool, real zod
-schemas, mock judge. No account, no spend, no signing.
+schemas, mock judge. No account, no spend, no signing. The test suite has 8 tests in `test/example.test.mjs`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
